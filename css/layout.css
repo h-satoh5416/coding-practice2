@@ -105,6 +105,11 @@ h2 span {
     background-color: #2e98e5;
 }
 
+#header .bg-white {
+    background-color: #f0f0f0;
+    padding: 5px;
+}
+
 #header .top-lead .underline-yellow {
     background: linear-gradient(transparent 60%, #ffff66 60%);
 }
