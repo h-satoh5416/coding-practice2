@@ -121,6 +121,8 @@ h2 span {
     font-weight: bold;
 }
 
+/*header-link*/
+
 #header .header-link {
     position: absolute;
     top: 0;
@@ -177,4 +179,45 @@ h2 span {
 
 #header .header-link li a:hover {
     color: #666;
+}
+
+/*campaign-badge*/
+
+.campaign-badge {
+    position: absolute;
+    right: 30px;
+    bottom: 70px;
+    background: url(../img/badge.svg) no-repeat center;
+    width: 180px;
+    height: 180px;
+    animation: rotate 3s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotateZ(0);
+    }
+    to {
+        transform: rotateZ(360deg);
+    }
+}
+
+.campaign-text {
+    position: absolute;
+    right: 30px;
+    bottom: 70px;
+    width: 180px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ff0;
+    font-weight: bold;
+    z-index: 2;
+    transition: all 0.3s;
+}
+
+.campaign-text:hover {
+    transform: translateY(-5px);
 }
