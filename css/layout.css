@@ -37,6 +37,15 @@ img {
     height: auto;
 }
 
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
 .header-area dl,
 .header-link li:last-child a,
 h2 span,
@@ -225,4 +234,61 @@ h2 span {
 
 .campaign-text:hover {
     transform: translateY(-5px);
+}
+
+/*g-nav*/
+
+#g-nav.panelactive {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background-color: #ffec04;
+    z-index: 99;
+}
+
+#g-nav-li {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background-color: #ffec04;
+    z-index: 99;
+    display: none;
+}
+
+#g-nav.panelactive #g-nav-li {
+    display: block;
+}
+
+#g-nav-li ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+#g-nav-li li {
+    position: relative;
+    width: 30%;
+    padding: 15px 20px;
+}
+
+#g-nav-li li::before {
+    content: "";
+    position: absolute;
+    top: 26px;
+    left: -10px;
+    width: 5px;
+    height: 5px;
+    background-color: #2e98e5;
+}
+
+#g-nav-li a {
+    font-weight: bold;
+    letter-spacing: 0.1em;
 }
