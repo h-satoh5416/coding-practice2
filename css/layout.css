@@ -245,6 +245,17 @@ h2 span {
     top: 0;
     background-color: #ffec04;
     z-index: 99;
+    opacity: 0;
+    animation: gnavAnime 0.6s forwards;
+}
+
+@keyframes gnavAnime {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
 }
 
 #g-nav-li {
@@ -270,12 +281,32 @@ h2 span {
     top: 50%;
     left: 50%;
     transform: translate(-50%,-50%);
+    opacity: 0;
+}
+
+#g-nav.panelactive ul {
+    opacity: 1;
 }
 
 #g-nav-li li {
     position: relative;
     width: 30%;
     padding: 15px 20px;
+    opacity: 0;
+}
+
+#g-nav.panelactive li {
+    opacity: 0;
+    animation: gnavLIstAnime 0.3s ease-in-out 0.3s forwards;
+}
+
+@keyframes gnavLIstAnime {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
 }
 
 #g-nav-li li::before {
@@ -291,4 +322,21 @@ h2 span {
 #g-nav-li a {
     font-weight: bold;
     letter-spacing: 0.1em;
+}
+
+.circle {
+    position: fixed;
+    top: -50px;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    background-color: #ffec04;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: all 0.6s;
+    z-index: 9;
+}
+
+.circle.circleactive {
+    transform: scale(100);
 }
