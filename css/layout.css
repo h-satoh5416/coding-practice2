@@ -340,3 +340,112 @@ h2 span {
 .circle.circleactive {
     transform: scale(100);
 }
+
+/*--------------Concept--------------*/
+
+#concept {
+    padding: 70px;
+    background: url(../img/flag_01.png) left top, url(../img/flag_02.png) right top;
+    background-repeat: no-repeat;
+    background-size: 250px auto;
+}
+
+#concept h2 {
+    margin-bottom: 50px;
+}
+
+#concept h2 span {
+    color: #2e98e5;
+}
+
+.concept-area {
+    padding: 80px 0;
+    position: relative;
+}
+
+.concept-area .concept-img {
+    width: 30%;
+    margin: 0 auto;
+}
+
+.concept-area .concept-img img {
+    border-radius: 50%;
+}
+
+.concept-area li {
+    font-size: 1.68vw;
+    position: absolute;
+}
+
+.concept-area li:nth-child(1) {
+    transform: rotate(15deg);
+    top: 12%;
+    left: 17%;
+}
+
+.concept-area li:nth-child(2) {
+    transform: rotate(10deg);
+    top: 37%;
+    left: 10%;
+}
+
+.concept-area li:nth-child(3) {
+    transform: rotate(-15deg);
+    top: 65%;
+    left: 12%;
+}
+
+.concept-area li:nth-child(4) {
+    transform: rotate(-15deg);
+    top: 12%;
+    right: 17%;
+}
+
+.concept-area li:nth-child(5) {
+    transform: rotate(-10deg);
+    top: 34%;
+    right: 10%;
+}
+
+.concept-area li:nth-child(6) {
+    transform: rotate(15deg);
+    top: 61%;
+    right: 12%;
+}
+
+.concept-area li::after {
+    content: "";
+    position: absolute;
+    width: 40px;
+    height: 2px;
+    bottom: -10px;
+    right: 10px;
+    background-color: #2e98e5;
+}
+
+.concept-area li:nth-child(4)::after,
+.concept-area li:nth-child(5)::after,
+.concept-area li:nth-child(6)::after {
+    left: 10px;
+}
+
+.concept-area .concept-btn {
+    padding-top: 50px;
+    text-align: center;
+}
+
+.concept-area .concept-btn a {
+    display: inline-block;
+    padding: 10px 30px;
+    border: 1px solid #333;
+    border-radius: 25px;
+    box-shadow: 3px 3px #333;
+    transition: all 0.3s;
+}
+
+.concept-area .concept-btn a:hover {
+    background-color: #333;
+    color: #fff;
+    transform: translate(3px,3px);
+    box-shadow: none;
+}
