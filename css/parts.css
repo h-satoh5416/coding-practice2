@@ -31,15 +31,15 @@
 }
 
 .img01 {
-    background: url(../img/main_01.png);
+    background-image: url(../img/main_01.png);
 }
 
 .img02 {
-    background: url(../img/main_02.png);
+    background-image: url(../img/main_02.png);
 }
 
 .img03 {
-    background: url(../img/main_03.png);
+    background-image: url(../img/main_03.png);
 }
 
 @keyframes slider {
