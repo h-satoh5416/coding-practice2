@@ -9,9 +9,9 @@ const circle = document.querySelector(".circle");
 openbtn.addEventListener("click", () => {
     toggleNavi();
     if(openbtn.classList.contains("active")) {
-        openbtn.setAttribute("area-expanded", "true");
+        openbtn.setAttribute("aria-expanded", "true");
     } else {
-        openbtn.setAttribute("area-expanded", "false");
+        openbtn.setAttribute("aria-expanded", "false");
     }
 });
 
@@ -26,6 +26,6 @@ naviLinks.forEach(naviLink => {
         openbtn.classList.remove("active");
         navi.classList.remove("panelactive");
         circle.classList.remove("circleactive");
-        openbtn.setAttribute("area-expanded", "false");
+        openbtn.setAttribute("aria-expanded", "false");
     });
 });
