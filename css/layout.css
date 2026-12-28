@@ -21,6 +21,7 @@ body {
     letter-spacing: 0.2em;
     background-color: #f0f0f0;
     overflow-wrap: break-word;
+    overflow-x: clip;
 }
 
 ul {
