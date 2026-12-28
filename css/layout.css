@@ -489,6 +489,7 @@ h2 span {
     padding: 20px 0;
     font-weight: bold;
     border-bottom: 1px solid #333;
+    transition: all 0.3s;
 }
 
 .news-area li:nth-child(1) a {
