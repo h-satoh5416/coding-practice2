@@ -449,3 +449,91 @@ h2 span {
     transform: translate(3px,3px);
     box-shadow: none;
 }
+
+/*--------------News--------------*/
+
+#news {
+    margin-bottom: 100px;
+    padding: 50px 0 100px 0;
+    position: relative;
+}
+
+#news::after {
+    content: "";
+    position: absolute;
+    width: 120%;
+    height: 100%;
+    top: 10px;
+    left: -50px;
+    background-color: #2e98e5;
+    transform: rotate(-5deg);
+    z-index: -1;
+}
+
+#news h2 {
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+.news-area {
+    margin: 0 auto;
+    padding: 40px 40px 60px 40px;
+    width: 70%;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.news-area li a {
+    display: block;
+    padding: 20px 0;
+    font-weight: bold;
+    border-bottom: 1px solid #333;
+}
+
+.news-area li:nth-child(1) a {
+    padding: 0 0 20px 0;
+}
+
+.news-area li a time {
+    padding-right: 25px;
+    font-weight: normal;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.news-area li a:hover {
+    color: #666;
+}
+
+#news .icon01 {
+    width: 100px;
+    height: auto;
+    position: absolute;
+    bottom: -50px;
+    right: 50px;
+}
+
+#news .icon02 {
+    width: 80px;
+    height: auto;
+    position: absolute;
+    top: -50px;
+    right: 90px;
+}
+
+#news .icon03 {
+    width: 200px;
+    height: auto;
+    position: absolute;
+    bottom: -120px;
+    left: 80px;
+}
+
+#news .icon04 {
+    width: 100px;
+    height: auto;
+    position: absolute;
+    top: 10px;
+    left: 50px;
+}
