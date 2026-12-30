@@ -146,3 +146,40 @@
     width: 100%;
     border-radius: 10px;
 }
+
+/*--------------ボタン--------------*/
+
+.btn {
+    display: inline-block;
+    width: 230px;
+    padding: 10px;
+    background-color: #ffec04;
+    border-radius: 25px;
+    text-align: center;
+    position: relative;
+}
+
+.btn::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    top: 20px;
+    right: 25px;
+    border-top: 2.5px solid #333;
+    border-right: 2.5px solid #333;
+    transform: rotate(45deg);
+}
+
+.btn:hover::after {
+    animation: btnAnime 0.5s;
+}
+
+@keyframes btnAnime {
+    50% {
+        right: 20px;
+    }
+    100% {
+        right: 25px;
+    }
+}

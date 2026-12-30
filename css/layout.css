@@ -594,3 +594,47 @@ h2 span {
     top: -5px;
     left: -5px;
 }
+
+/*--------------Contact--------------*/
+
+#contact {
+    padding: 100px 30px;
+    text-align: center;
+    background: url(../img/bg_footer.jpg) no-repeat center / cover;
+}
+
+#contact h2 {
+    margin-bottom: 50px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+    position: relative;
+}
+
+#contact h2::after {
+    content: "";
+    position: absolute;
+    width: 2.8em;
+    height: 5px;
+    top: 62px;
+    left: 45.5%;
+    background-color: #fff;
+}
+
+#contact p {
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+#contact br {
+    display: none;
+}
+
+#contact ul {
+    display: flex;
+    justify-content: center;
+}
+
+#contact li {
+    padding: 0 20px 20px 0;
+}
