@@ -117,3 +117,32 @@
     width: 30%;
     transform: translateY(-6px) rotate(135deg);
 }
+
+/*--------------gallery--------------*/
+
+.gallery {
+    margin-bottom: 100px;
+    padding: 50px 0;
+    background: url(../img/border.png) left top, url(../img/border.png) left bottom;
+    background-repeat: repeat-x;
+    background-size: 50px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.gal-slider {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    width: 200%;
+}
+
+.gal-slider li {
+    width: 25%;
+    margin: 0 10px;
+}
+
+.gal-slider img {
+    width: 100%;
+    border-radius: 10px;
+}
