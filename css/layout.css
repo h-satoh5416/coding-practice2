@@ -638,3 +638,81 @@ h2 span {
 #contact li {
     padding: 0 20px 20px 0;
 }
+
+/*--------------Footer--------------*/
+
+#footer {
+    padding: 70px;
+    background-color: #2e98e5;
+    color: #fff;
+}
+
+#footer a {
+    color: #fff;
+}
+
+#footer .footer-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-area .info {
+    width: 30%;
+}
+
+.footer-area .footer-title,
+.footer-area .info li:first-of-type {
+    margin-bottom: 10px;
+}
+
+.footer-area .info span {
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+.footer-area .info li dt,
+.footer-area .info li dd {
+    display: inline-block;
+}
+
+.footer-area .info li dt {
+    margin-right: 10px;
+}
+
+#footer-nav {
+    width: 65%;
+}
+
+#footer-nav ul {
+    display: flex;
+    margin-bottom: 50px;
+}
+
+#footer-nav li {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+}
+
+#footer-nav li a {
+    padding: 0 10px;
+    position: relative;
+}
+
+#footer-nav li a::before {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    top: 5px;
+    left: -10px;
+    border-top: 2.5px solid #fff;
+    border-right: 2.5px solid #fff;
+    transform: rotate(45deg);
+
+}
+
+#footer small {
+    display: block;
+    text-align: right;
+}
